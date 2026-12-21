@@ -1,8 +1,21 @@
-[简体中文](README.md) · **English**
+<h1 align="center">Starrim Gallery // Nikon Z30</h1>
+<p align="center"><em>Open directly to your photographs and browse by camera, date or collection.</em></p>
+<p align="center">
+<img alt="platform Android 12+" src="https://img.shields.io/badge/platform-Android%2012%2B-40566b?style=flat-square">
+<img alt="stack Kotlin + Compose" src="https://img.shields.io/badge/stack-Kotlin%20%2B%20Compose-52665e?style=flat-square">
+<img alt="license GPLv3 + terms" src="https://img.shields.io/badge/license-GPLv3%20%2B%20terms-665c50?style=flat-square">
+</p>
+<p align="center"><a href="README.md">简体中文</a> &nbsp; / &nbsp; English</p>
+<p align="center"><a href="#features">Features</a> &nbsp; · &nbsp; <a href="#demo">Demo</a> &nbsp; · &nbsp; <a href="#build">Build</a> &nbsp; · &nbsp; <a href="#license">License</a></p>
 
-![Starrim Gallery · Camera roll   /   Nikon Z30   /   Android](assets/banner.svg)
+<p align="center">
+<a href="assets/view-1.png"><img src="assets/view-1.png" width="24%" alt="Starrim Gallery 1"></a>
+<a href="assets/view-2.png"><img src="assets/view-2.png" width="24%" alt="Starrim Gallery 2"></a>
+<a href="assets/view-3.png"><img src="assets/view-3.png" width="24%" alt="Starrim Gallery 3"></a>
+<a href="assets/view-4.png"><img src="assets/view-4.png" width="24%" alt="Starrim Gallery 4"></a>
+</p>
 
-# Starrim Gallery
+<a id="features"></a>
 
 I want the first screen of my gallery to show **photos I took**. Screenshots, recordings and downloaded images tend to bury them. I also shoot with a **Nikon Z30**, so I changed the home timeline to let me browse by camera.
 
@@ -22,23 +35,39 @@ The gallery remembers the last source you chose. If you selected the Z30 and no 
 
 Connect a reader to Android or mount a share from a PC or NAS. Choose Photography → Backup → Import originals. New files go to `Pictures/Gallery Imports`. The gallery reads camera metadata from those files. Z30 support covers imported photos, without remote camera control or automatic wireless transfer.
 
-![Starrim Gallery · Interface tour](assets/tour.gif)
-
-*The tour shows the Photography section. The Android UI was rendered on a PC with 24 sample illustrations and fictional camera metadata.*
-
 Narrow a burst by focal length, aperture, shutter speed or ISO before comparing compositions. The gallery previews the JPEG embedded in a NEF so you can pick frames quickly and keep the RAW file for editing.
 
 Four- and five-star shots appear in the portfolio unless marked as rejected. Separate editing flags let you pick up where you left off. The calendar and focal-length breakdown help you revisit a shoot.
 
-<p align="center">
-<a href="assets/view-1.png"><img src="assets/view-1.png" width="24%" alt="Review"></a>
-<a href="assets/view-2.png"><img src="assets/view-2.png" width="24%" alt="Portfolio"></a>
-<a href="assets/view-3.png"><img src="assets/view-3.png" width="24%" alt="Calendar"></a>
-<a href="assets/view-4.png"><img src="assets/view-4.png" width="24%" alt="Backup"></a>
-</p>
-
 Export selected originals through the Android file picker or back them up to a NAS over WebDAV. Originals retain EXIF, so check location and device details before sharing. Requires Android 12 or later.
 
----
+<a id="demo"></a>
 
-This repository showcases the app. Source code and installers are not included. [Security and privacy](SECURITY.md)
+<details>
+<summary>Demo · GIF</summary>
+
+![Starrim Gallery · Demo](assets/tour.gif)
+
+*The tour shows the Photography section. The Android UI was rendered on a PC with 24 sample illustrations and fictional camera metadata.*
+
+</details>
+
+<a id="build"></a>
+
+## Build
+
+[app/src/main](app/src/main) · [app/src/test](app/src/test)
+
+Use JDK 17 and Android SDK 37. Set ANDROID_HOME or sdk.dir in local.properties. This builds an arm64 debug APK with application ID com.starrim.gallery. Browsing and importing photos work without a face model. Face detection requires face_detection_yunet_2026may.onnx in app/src/main/assets/models/.
+
+~~~powershell
+.\gradlew.bat -PabiOnly=arm64-v8a :app:testDebugUnitTest :app:assembleDebug
+~~~
+
+<a id="license"></a>
+
+## License
+
+This unofficial fork retains the [Photon Gallery GPLv3 license and additional terms](LICENSE). See [third-party notices](LICENSES.md) and the [font license](OFL.txt).
+
+[Security](SECURITY.md)

@@ -1,0 +1,4 @@
+<resources>
+    <color name="gallery_mountain">@android:color/system_accent1_700</color>
+    <color name="gallery_hill">@android:color/system_accent1_400</color>
+</resources>

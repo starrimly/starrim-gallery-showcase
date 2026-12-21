@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="22" android:translateY="21">
+        <path android:fillColor="@color/gallery_mountain" android:pathData="M24,12.6a6.4,6.4 0,1 0,0 12.8a6.4,6.4 0,1 0,0 -12.8" />
+        <path android:fillColor="@color/gallery_hill" android:pathData="M6,45L20,29Q23,26 26,29L29,32L16,47Q8,47 6,45Z" />
+        <path android:fillColor="@color/gallery_mountain" android:pathData="M18,51L40,24Q43,20 46,24L58,40Q58,51 46,51Z" />
+    </group>
+</vector>
