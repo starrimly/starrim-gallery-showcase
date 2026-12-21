@@ -1,56 +1,44 @@
 [简体中文](README.md) · **English**
 
-![Starrim Gallery · Android   /   Z30 photo review](assets/banner.svg)
+![Starrim Gallery · Camera roll   /   Nikon Z30   /   Android](assets/banner.svg)
 
 # Starrim Gallery
 
-**Unofficial fork** of [Photon Gallery](https://github.com/Bn5prS/Photon_Gallery) by Bn5prS. The original gallery, AI features and interface architecture belong to the upstream project. This edition adds a Z30 photography workflow. No affiliation with Nikon.
+I want the first screen of my gallery to show **photos I took**. Screenshots, recordings and downloaded images tend to bury them. I also shoot with a **Nikon Z30**, so I changed the home timeline to let me browse by camera.
 
-Photon Gallery · Copyright (C) 2024-2026 Bn5prS · [LICENSE](LICENSE) · [LICENSES.md](LICENSES.md)
+**This is an unofficial fork of [Photon Gallery](https://github.com/Bn5prS/Photon_Gallery).** Bn5prS created the original gallery, on-device AI and UI architecture. My changes focus on the home timeline and the workflow from Z30 import to selection and backup. This project is independent of Nikon.
 
-Separate Nikon Z30 shots from phone photos and make your first selection on Android.
+Photon Gallery · Copyright (C) 2024-2026 Bn5prS · [License](LICENSE) · [Third-party notices](LICENSES.md)
 
-![Starrim Gallery · Interface tour](assets/tour.gif)
+## What opens on the home screen
 
-> Twelve of 24 synthetic landscapes have five stars. The fork’s Compose screens were rendered locally on a PC.
+- **Phone photos** is the initial view. It shows stills from the phone’s camera folders and leaves out screenshots, screen recordings and videos. Photos migrated from a previous phone can appear here too.
+- **Nikon Z30** appears once the index recognizes shots from the camera. Switch to this view to see just those shots. Matching RAW + JPEG pairs occupy one tile.
+- **All photos** keeps screenshots, videos and pictures with missing camera metadata within reach.
 
-**Full-size screenshots**  [Review Z30 shots](assets/view-1.png) · [View top picks](assets/view-2.png) · [Find a shoot by date](assets/view-3.png) · [Choose a destination](assets/view-4.png)
-
-## Features
-
-| Tool | What you can do |
-|---|---|
-| **Source filters** | Use camera metadata to separate Z30 and phone photos. Images without a recognized model remain accessible in the full library. |
-| **RAW review** | Preview embedded JPEGs and associate RAW and JPEG files by folder, base name and capture time. The preview does not develop sensor data. |
-| **Photo search** | Filter by camera, lens, focal length, aperture or ISO. Try 35mm or ISO>800 to narrow a shoot. |
-| **Culling** | Compare frames and mark shots for editing, completion or rejection. Non-rejected four- and five-star photos enter the portfolio. |
-| **Shoot history** | Browse the calendar and shooting sessions. Break down photos by camera, lens, focal length, month or folder. |
-| **Backup and import** | Export selected originals to a system-accessible folder or use WebDAV. Original files carry EXIF, so verify the destination. |
+The gallery remembers the last source you chose. If you selected the Z30 and no matching files remain, the home screen falls back to phone photos.
 
 ## From card reader to portfolio
 
-1. **Import.** In Photography → Backup, choose the original-file import action. Use the Android file picker to select test images from a card reader or mounted share. New files go to `Pictures/Gallery Imports`.
-2. **Filter.** Let the app read camera metadata, then select Nikon Z30. Try the Chinese query “最近七天的Z30照片” for Z30 photos added in the last seven days. The filter uses media library dates. Files stripped of model metadata may be missed.
-3. **Review.** Preview the JPEG embedded in a NEF, compare compositions and flag picks or shots to edit. Non-rejected four- and five-star photos appear in the portfolio.
+Connect a reader to Android or mount a share from a PC or NAS. Choose Photography → Backup → Import originals. New files go to `Pictures/Gallery Imports`. The gallery reads camera metadata from those files. Z30 support covers imported photos, without remote camera control or automatic wireless transfer.
 
-## Camera support and privacy
+![Starrim Gallery · Interface tour](assets/tour.gif)
 
-This workflow uses files accessible to Android. It requires no camera remote control or Bluetooth pairing. NEF preview quality depends on the embedded image. Original-file backups preserve EXIF, which can include location and device information. Share a sanitized copy and keep your original.
+*The tour shows the Photography section. The Android UI was rendered on a PC with 24 sample illustrations and fictional camera metadata.*
 
-Requires Android 12 or later.
+Narrow a burst by focal length, aperture, shutter speed or ISO before comparing compositions. The gallery previews the JPEG embedded in a NEF so you can pick frames quickly and keep the RAW file for editing.
 
-
-### Inside the app
+Four- and five-star shots appear in the portfolio unless marked as rejected. Separate editing flags let you pick up where you left off. The calendar and focal-length breakdown help you revisit a shoot.
 
 <p align="center">
-<a href="assets/view-1.png"><img src="assets/view-1.png" width="24%" alt="Review Z30 shots"></a>
-<a href="assets/view-2.png"><img src="assets/view-2.png" width="24%" alt="View top picks"></a>
-<a href="assets/view-3.png"><img src="assets/view-3.png" width="24%" alt="Find a shoot by date"></a>
-<a href="assets/view-4.png"><img src="assets/view-4.png" width="24%" alt="Choose a destination"></a>
+<a href="assets/view-1.png"><img src="assets/view-1.png" width="24%" alt="Review"></a>
+<a href="assets/view-2.png"><img src="assets/view-2.png" width="24%" alt="Portfolio"></a>
+<a href="assets/view-3.png"><img src="assets/view-3.png" width="24%" alt="Calendar"></a>
+<a href="assets/view-4.png"><img src="assets/view-4.png" width="24%" alt="Backup"></a>
 </p>
+
+Export selected originals through the Android file picker or back them up to a NAS over WebDAV. Originals retain EXIF, so check location and device details before sharing. Requires Android 12 or later.
 
 ---
 
-This preview contains documentation only. The walkthrough assumes an existing development build. No download is available here.
-
-[Security and privacy](SECURITY.md)
+This repository showcases the app. Source code and installers are not included. [Security and privacy](SECURITY.md)
